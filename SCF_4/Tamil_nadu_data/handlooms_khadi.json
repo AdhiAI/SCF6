@@ -1,0 +1,57 @@
+[
+  {
+    "id": "TN_HTK_001",
+    "name_en": "Distribution of Free Sarees and Dhoties Scheme",
+    "name_ta": "விலையில்லா வேட்டி மற்றும் சேலை வழங்கும் திட்டம்",
+    "dept": "Handlooms, Handicrafts, Textiles and Khadi",
+    "category": "Flagship Support",
+    "details": "Annual distribution of sarees and dhoties to poor people in rural and urban areas during the festive season.",
+    "eligibility": "Economically weaker sections of society in rural and urban Tamil Nadu.",
+    "benefit": "One set of saree/dhoti distributed annually.",
+    "link": "https://www.tn.gov.in/scheme_list.php?dep_id=OQ=="
+  },
+  {
+    "id": "TN_HTK_002",
+    "name_en": "Free Supply of Uniforms to School Children",
+    "name_ta": "பள்ளி மாணவர்களுக்கு விலையில்லா சீருடைகள் வழங்கும் திட்டம்",
+    "dept": "Handlooms, Handicrafts, Textiles and Khadi",
+    "category": "Student Support",
+    "details": "Government procures school uniforms from textile co-operatives for distribution to students.",
+    "eligibility": "Students from Class 1 to 8 studying in Govt and Govt-aided schools who benefit from the Nutritious Meal Programme.",
+    "benefit": "4 sets of uniforms provided annually per student.",
+    "link": "https://www.tn.gov.in/scheme_list.php?dep_id=OQ=="
+  },
+  {
+    "id": "TN_HTK_003",
+    "name_en": "Free Electricity to Handloom Weavers",
+    "name_ta": "கைத்தறி நெசவாளர்களுக்கு விலையில்லா மின்சாரம் வழங்கும் திட்டம்",
+    "dept": "Handlooms, Handicrafts, Textiles and Khadi",
+    "category": "Livelihood Support",
+    "details": "Provision of free electricity to ease the financial burden of handloom households.",
+    "eligibility": "Registered handloom weaver households in Tamil Nadu.",
+    "benefit": "Free electricity up to 200 units bi-monthly.",
+    "link": "https://www.tn.gov.in/scheme_list.php?dep_id=OQ=="
+  },
+  {
+    "id": "TN_HTK_004",
+    "name_en": "Free and Subsidized Electricity to Powerloom Weavers",
+    "name_ta": "விசைத்தறி நெசவாளர்களுக்கு விலையில்லா மற்றும் மானிய விலையில் மின்சாரம்",
+    "dept": "Handlooms, Handicrafts, Textiles and Khadi",
+    "category": "Livelihood Support",
+    "details": "Assistance to powerloom weavers to ensure sustainability and production growth.",
+    "eligibility": "Registered powerloom weavers in Tamil Nadu.",
+    "benefit": "Free electricity up to 750 units bi-monthly.",
+    "link": "https://www.tn.gov.in/scheme_list.php?dep_id=OQ=="
+  },
+  {
+    "id": "TN_HTK_005",
+    "name_en": "Co-optex Rebate Subsidy Scheme",
+    "name_ta": "கோ-ஆப்டெக்ஸ் தள்ளுபடி மானியத் திட்டம்",
+    "dept": "Handlooms, Handicrafts, Textiles and Khadi",
+    "category": "Marketing Support",
+    "details": "Offering seasonal rebates on handloom products sold through Co-optex outlets.",
+    "eligibility": "General public purchasing from Co-optex (indirectly benefits weavers through sales).",
+    "benefit": "Discounts up to 30% during festival periods.",
+    "link": "https://www.tn.gov.in/scheme_list.php?dep_id=OQ=="
+  }
+]

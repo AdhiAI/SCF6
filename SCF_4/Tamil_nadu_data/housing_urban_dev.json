@@ -1,0 +1,7 @@
+[
+  { "id": "1", "name_en": "Kalaignarin Kanavu Illam (Dream Home Scheme)", "name_ta": "கலைஞரின் கனவு இல்லம் திட்டம்", "dept": "Housing", "category": "Housing", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=MTU=" },
+  { "id": "2", "name_en": "Samathuvapuram Scheme", "name_ta": "பெரியார் நினைவு சமத்துவபுரம் திட்டம்", "dept": "Housing", "category": "Social Equality", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=MTU=" },
+  { "id": "3", "name_en": "Pradhan Mantri Awas Yojana - Urban (PMAY-U)", "name_ta": "பிரதம மந்திரி நகர்ப்புற குடியிருப்புத் திட்டம்", "dept": "Housing", "category": "Housing", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=MTU=" },
+  { "id": "4", "name_en": "TN Housing Board (TNHB) Allotment", "name_ta": "தமிழ்நாடு வீட்டு வசதி வாரிய மனைகள் ஒதுக்கீடு", "dept": "Housing", "category": "Housing", "link": "https://tnhb.tn.gov.in/" },
+  { "id": "5", "name_en": "Slum Clearance and Resettlement Scheme", "name_ta": "குடிசை மாற்று மற்றும் மறுவாழ்வுத் திட்டம்", "dept": "Housing", "category": "Social Welfare", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=MTU=" }
+]

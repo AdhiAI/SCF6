@@ -1,0 +1,5 @@
+[
+  { "id": "1", "name_en": "State Support Mission for Sustainable Development", "name_ta": "நிலையான வளர்ச்சிக்கான மாநில ஆதரவு பணி", "dept": "Planning", "category": "Development", "link": "https://niti.gov.in/" },
+  { "id": "2", "name_en": "Aspirational Districts and Blocks Programme Support", "name_ta": "வளர்ச்சி குன்றிய மாவட்டங்கள் மற்றும் வட்டாரங்களுக்கான மேம்பாட்டுத் திட்டம்", "dept": "Planning", "category": "Infrastructure", "link": "https://niti.gov.in/" },
+  { "id": "3", "name_en": "Data Management & Analysis Initiative", "name_ta": "தரவு மேலாண்மை மற்றும் பகுப்பாய்வு முயற்சி", "dept": "Planning", "category": "Governance", "link": "https://niti.gov.in/" }
+]

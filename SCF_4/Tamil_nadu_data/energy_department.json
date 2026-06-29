@@ -1,0 +1,12 @@
+[
+  { "id": "1", "name_en": "Free Electricity for Agriculture", "name_ta": "விவசாயிகளுக்கு விலையில்லா மின்சாரம் வழங்கும் திட்டம்", "dept": "Energy", "category": "Subsidy", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=Mw==" },
+  { "id": "2", "name_en": "PM-KUSUM (Solar Pumps for Farmers)", "name_ta": "பி.எம்-குசும் திட்டம் (விவசாயிகளுக்கு சூரியசக்தி பம்புகள்)", "dept": "Energy", "category": "Solar", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=Mw==" },
+  { "id": "3", "name_en": "Free Electricity to Handloom Weavers (up to 200 units)", "name_ta": "கைத்தறி நெசவாளர்களுக்கு விலையில்லா மின்சாரம் (200 யூனிட்கள் வரை)", "dept": "Energy", "category": "Subsidy", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=Mw==" },
+  { "id": "4", "name_en": "Free/Subsidized Electricity to Powerloom Weavers", "name_ta": "விசைத்தறி நெசவாளர்களுக்கு விலையில்லா மற்றும் மானிய மின்சாரம்", "dept": "Energy", "category": "Subsidy", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=Mw==" },
+  { "id": "5", "name_en": "Rooftop Solar Subsidy Scheme (PM-Surya Ghar)", "name_ta": "வீட்டு மாடி சூரியசக்தி மானியத் திட்டம்", "dept": "Energy", "category": "Solar", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=Mw==" },
+  { "id": "6", "name_en": "Free Electricity to Domestic Consumers (First 100 Units)", "name_ta": "வீட்டு உபயோக மின்சாரம் - முதல் 100 யூனிட்கள் விலையில்லா மின்சாரம்", "dept": "Energy", "category": "Subsidy", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=Mw==" },
+  { "id": "7", "name_en": "Electricity Connection for Hut Dwellers", "name_ta": "குடிசைவாசிகளுக்கான மின் இணைப்புத் திட்டம்", "dept": "Energy", "category": "Social Welfare", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=Mw==" },
+  { "id": "8", "name_en": "Subsidized Biogas Plants", "name_ta": "மானிய விலையில் உயிரி எரிவாயு கலன்கள்", "dept": "Energy", "category": "Energy", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=Mw==" },
+  { "id": "9", "name_en": "Energy Conservation Awards", "name_ta": "ஆற்றல் சேமிப்பு விருதுகள்", "dept": "Energy", "category": "Award", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=Mw==" },
+  { "id": "10", "name_en": "Solar Powered Green House Lighting", "name_ta": "பசுமை வீடுகளுக்கு சூரியசக்தி மின் விளக்குகள்", "dept": "Energy", "category": "Solar", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=Mw==" }
+]

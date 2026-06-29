@@ -1,0 +1,11 @@
+[
+  { "id": "1", "name_en": "Free Bus Pass Scheme for Students", "name_ta": "மாணவர்களுக்கான விலையில்லா பேருந்து பயண அட்டை திட்டம்", "dept": "Transport", "category": "Student Support", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=MzA=" },
+  { "id": "2", "name_en": "College Student Concession Ticket (50% Discount)", "name_ta": "கல்லூரி மாணவர்களுக்கான 50 சதவீத கட்டணச் சலுகை", "dept": "Transport", "category": "Student Support", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=MzA=" },
+  { "id": "3", "name_en": "Free Bus Pass for Senior Citizens", "name_ta": "முதியோர்களுக்கான விலையில்லா பேருந்து பயண அட்டை திட்டம்", "dept": "Transport", "category": "Welfare", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=MzA=" },
+  { "id": "4", "name_en": "Amma Two Wheeler Scheme for Working Women (Subsidy)", "name_ta": "பணிபுரியும் பெண்களுக்கான அம்மா இருசக்கர வாகனத் திட்டம்", "dept": "Transport", "category": "Subsidy", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=MzA=" },
+  { "id": "5", "name_en": "Road Safety Awareness and Training", "name_ta": "சாலை பாதுகாப்பு விழிப்புணர்வு மற்றும் பயிற்சி", "dept": "Transport", "category": "Safety", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=MzA=" },
+  { "id": "6", "name_en": "Financial Assistance to Road Accident Victims", "name_ta": "சாலை விபத்தில் பாதிக்கப்பட்டோருக்கான நிதியுதவி", "dept": "Transport", "category": "Emergency", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=MzA=" },
+  { "id": "7", "name_en": "Concession for Differently Abled Persons", "name_ta": "மாற்றுத்திறனாளிகளுக்கான பேருந்து பயணச் சலுகை", "dept": "Transport", "category": "Welfare", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=MzA=" },
+  { "id": "8", "name_en": "Driving Training for SC/ST and Minority Youth", "name_ta": "ஆதிதிராவிடர் மற்றும் சிறுபான்மையின இளைஞர்களுக்கான ஓட்டுநர் பயிற்சி", "dept": "Transport", "category": "Skill Development", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=MzA=" },
+  { "id": "9", "name_en": "Subsidized e-Auto Rickshaw Purchase", "name_ta": "மானியம் மூலம் மின்சார ஆட்டோ ரிக்சா வாங்கும் திட்டம்", "dept": "Transport", "category": "Subsidy", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=MzA=" }
+]

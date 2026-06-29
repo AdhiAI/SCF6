@@ -1,0 +1,5 @@
+[
+  { "id": "1", "name_en": "e-Sevai Center Franchise Scheme", "name_ta": "இ-சேவை மைய உரிமம் வழங்கும் திட்டம்", "dept": "IT & Digital Services", "category": "Entrepreneurship", "link": "https://www.tnesevai.tn.gov.in/" },
+  { "id": "2", "name_en": "Tamil Nadu Startup and Innovation Mission (TANSIM)", "name_ta": "தமிழ்நாடு புத்தொழில் மற்றும் கண்டுபிடிப்பு இயக்கம்", "dept": "IT & Digital Services", "category": "Startup", "link": "https://startupnadu.in/" },
+  { "id": "3", "name_en": "Free Data Card for College Students", "name_ta": "கல்லூரி மாணவர்களுக்கான விலையில்லா தரவு அட்டை (Data Card)", "dept": "IT & Digital Services", "category": "Student Support", "link": "https://www.tn.gov.in/scheme_details.php?id=MTg=" }
+]

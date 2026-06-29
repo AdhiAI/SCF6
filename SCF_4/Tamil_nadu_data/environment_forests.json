@@ -1,0 +1,5 @@
+[
+  { "id": "1", "name_en": "Compensation for Crop Damage by Wildlife", "name_ta": "வனவிலங்குகளால் ஏற்படும் பயிர் சேதத்திற்கு இழப்பீடு", "dept": "Environment and Forests", "category": "Compensation", "link": "https://www.tn.gov.in/scheme_details.php?id=OA==" },
+  { "id": "2", "name_en": "Tamil Nadu Green Mission (Tree Plantation)", "name_ta": "தமிழ்நாடு பசுமை இயக்கம் (மரம் நடுதல் திட்டம்)", "dept": "Environment and Forests", "category": "Environment", "link": "https://www.tn.gov.in/scheme_details.php?id=OA==" },
+  { "id": "3", "name_en": "Eco-Club Programme for Schools", "name_ta": "பள்ளிகளுக்கான பசுமைப் படை (Eco-Club) திட்டம்", "dept": "Environment and Forests", "category": "Education", "link": "https://www.tn.gov.in/scheme_details.php?id=OA==" }
+]

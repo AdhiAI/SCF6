@@ -1,0 +1,263 @@
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SchemeFind — Find Your Benefits</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700;800&family=Noto+Sans+Tamil:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+
+    <!-- ══════════════════════════════════════════════
+        PAGE 1 — HOMEPAGE
+    ══════════════════════════════════════════════ -->
+    <div id="page-home" class="page active">
+
+      <!-- Header -->
+      <header class="header">
+        <div class="logo">
+          <div class="logo-icon">🏛️</div>
+          <div>
+            <div class="logo-name">SchemeFind</div>
+            <div class="logo-tag" id="logoTag">TN & PY Schemes</div>
+          </div>
+        </div>
+        <button class="lang-pill" onclick="toggleLang()">
+          <span id="langLabel">தமிழ்</span>
+        </button>
+      </header>
+
+      <!-- Hero -->
+      <section class="hero">
+        <div class="hero-circles">
+          <div class="hc hc1"></div>
+          <div class="hc hc2"></div>
+          <div class="hc hc3"></div>
+        </div>
+        <div class="hero-inner">
+          <div class="hero-emoji">🤝</div>
+          <h1 class="hero-title" data-en="Government Help<br>Made Simple" data-ta="அரசு திட்டங்கள்<br>எளிதாக கண்டறியுங்கள்">Government Help<br>Made Simple</h1>
+          <p class="hero-sub" data-en="Tell us about yourself. We'll find every scheme you can apply for — in seconds." data-ta="உங்களைப் பற்றி சொல்லுங்கள். நாங்கள் உங்களுக்கு பொருந்தும் அனைத்து திட்டங்களையும் கண்டறிவோம்.">Tell us about yourself. We'll find every scheme you can apply for — in seconds.</p>
+
+          <button class="cta-main" onclick="startWizard()">
+            <span class="cta-icon">🔍</span>
+            <span data-en="Find My Schemes" data-ta="என் திட்டங்களை கண்டறி">Find My Schemes</span>
+            <span class="cta-arrow">→</span>
+          </button>
+
+          <div class="trust-row">
+            <div class="trust-chip">✅ <span id="schemeCount">555+ Schemes</span></div>
+            <div class="trust-chip">🏢 <span data-en="TN + Puducherry" data-ta="TN + புதுச்சேரி">TN + Puducherry</span></div>
+            <div class="trust-chip">🆓 <span data-en="Free to Use" data-ta="இலவசம்">Free to Use</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- How it works -->
+      <section class="how-section">
+        <h2 class="section-title" data-en="How It Works" data-ta="எப்படி பயன்படுத்துவது">How It Works</h2>
+        <div class="steps-row">
+          <div class="step-card">
+            <div class="step-num">1</div>
+            <div class="step-emoji">📝</div>
+            <div class="step-text" data-en="Answer a few simple questions about yourself" data-ta="உங்களைப் பற்றி சில கேள்விகளுக்கு பதில் சொல்லுங்கள்">Answer a few simple questions about yourself</div>
+          </div>
+          <div class="step-arrow">→</div>
+          <div class="step-card">
+            <div class="step-num">2</div>
+            <div class="step-emoji">⚡</div>
+            <div class="step-text" data-en="We match your profile to the right schemes" data-ta="உங்கள் தகவலுக்கு பொருந்தும் திட்டங்களை கண்டறிவோம்">We match your profile to the right schemes</div>
+          </div>
+          <div class="step-arrow">→</div>
+          <div class="step-card">
+            <div class="step-num">3</div>
+            <div class="step-emoji">🎯</div>
+            <div class="step-text" data-en="See all schemes you can apply for — with official links" data-ta="நீங்கள் விண்ணப்பிக்கக்கூடிய அனைத்து திட்டங்களையும் பாருங்கள்">See all schemes you can apply for — with official links</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Browse all -->
+      <section class="browse-section">
+        <button class="browse-btn" onclick="showPage('page-browse')">
+          <span>📋</span>
+          <span data-en="Browse All Schemes" data-ta="அனைத்து திட்டங்களையும் பாருங்கள்">Browse All Schemes</span>
+        </button>
+      </section>
+
+      <footer class="footer">
+        <p data-en="Data from Tamil Nadu (tn.gov.in) & Puducherry (py.gov.in) Governments • Not an official site" data-ta="தரவு தமிழ்நாடு மற்றும் புதுச்சேரி அரசுகளிடமிருந்து • இது அதிகாரப்பூர்வ தளம் அல்ல">Data from Tamil Nadu (tn.gov.in) & Puducherry (py.gov.in) Governments • Not an official site</p>
+      </footer>
+    </div>
+
+
+    <!-- ══════════════════════════════════════════════
+        PAGE 2 — WIZARD
+    ══════════════════════════════════════════════ -->
+    <div id="page-wizard" class="page">
+
+      <div class="wizard-wrap">
+        <!-- Top bar -->
+        <div class="wizard-topbar">
+          <button class="back-btn" onclick="wizardBack()">← <span data-en="Back" data-ta="பின்னால்">Back</span></button>
+          <div class="wizard-progress-text" id="wizardProgressText">Step 1 of 8</div>
+          <button class="lang-pill small" onclick="toggleLang()"><span id="langLabel2">தமிழ்</span></button>
+        </div>
+
+        <!-- Progress bar -->
+        <div class="progress-bar-wrap">
+          <div class="progress-bar-fill" id="progressFill"></div>
+        </div>
+
+        <!-- Steps container -->
+        <div class="wizard-body" id="wizardBody">
+          <!-- Steps injected by JS -->
+        </div>
+      </div>
+    </div>
+
+
+    <!-- ══════════════════════════════════════════════
+        PAGE 3 — RESULTS
+    ══════════════════════════════════════════════ -->
+    <div id="page-results" class="page">
+      <div class="results-page-wrap">
+
+        <div class="results-topbar">
+          <button class="back-btn" onclick="showPage('page-home')">← <span data-en="Home" data-ta="முகப்பு">Home</span></button>
+          <button class="lang-pill small" onclick="toggleLang()"><span id="langLabel3">தமிழ்</span></button>
+        </div>
+
+        <div class="results-hero">
+          <div class="results-avatar" id="resultsAvatar">👤</div>
+          <div>
+            <h2 class="results-name" id="resultsName">Adhi's Schemes</h2>
+            <p class="results-sub" id="resultsSub">Loading matched schemes...</p>
+          </div>
+        </div>
+
+        <!-- Profile summary chips -->
+        <div class="profile-chips" id="profileChips"></div>
+
+        <!-- Matched schemes -->
+        <div class="matched-grid" id="matchedGrid"></div>
+
+        <!-- No results -->
+        <div class="no-match hidden" id="noMatch">
+          <div style="font-size:56px">😔</div>
+          <p data-en="No exact matches found, but here are nearby schemes that may still help you." data-ta="சரியான பொருத்தம் இல்லை, ஆனால் இந்த திட்டங்கள் உதவலாம்.">No exact matches found, but here are nearby schemes that may still help you.</p>
+        </div>
+
+        <div class="results-actions">
+          <button class="redo-btn" onclick="startWizard()" data-en="🔄 Try Again" data-ta="🔄 மீண்டும் முயற்சி">🔄 Try Again</button>
+          <button class="browse-all-btn" onclick="showPage('page-browse')" data-en="📋 Browse All Schemes" data-ta="📋 அனைத்து திட்டங்கள்">📋 Browse All Schemes</button>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- ══════════════════════════════════════════════
+        PAGE 4 — BROWSE ALL
+    ══════════════════════════════════════════════ -->
+    <div id="page-browse" class="page">
+      <div class="browse-page-wrap">
+        <div class="browse-topbar">
+          <button class="back-btn" onclick="showPage('page-home')">← <span data-en="Home" data-ta="முகப்பு">Home</span></button>
+          <h2 class="browse-heading" data-en="All Schemes" data-ta="அனைத்து திட்டங்கள்">All Schemes</h2>
+          <button class="lang-pill small" onclick="toggleLang()"><span id="langLabel4">தமிழ்</span></button>
+        </div>
+
+        <!-- Search & filters -->
+        <div class="browse-search-bar">
+          <span class="search-icon-inner">🔍</span>
+          <input type="text" id="browseSearch" class="browse-search-input"
+            placeholder="Search schemes..."
+            oninput="browseFilter()">
+        </div>
+
+        <!-- State filter pills -->
+        <div class="state-filter-row" id="stateFilterRow">
+          <button class="state-pill active" id="stateAll" onclick="setBrowseState('all')">🌐 All States</button>
+          <button class="state-pill" id="stateTN" onclick="setBrowseState('TN')">Tamil Nadu</button>
+          <button class="state-pill" id="statePY" onclick="setBrowseState('PY')">Puducherry</button>
+        </div>
+
+        <div class="browse-filters">
+          <select id="browseDept" class="browse-select" onchange="browseFilter()">
+            <option value="" data-en="All Departments" data-ta="அனைத்து துறைகள்">All Departments</option>
+          </select>
+          <select id="browseCat" class="browse-select" onchange="browseFilter()">
+            <option value="" data-en="All Categories" data-ta="அனைத்து வகைகள்">All Categories</option>
+          </select>
+        </div>
+        <div class="browse-count" id="browseCount">Showing schemes</div>
+
+        <div class="browse-grid" id="browseGrid"></div>
+      </div>
+    </div>
+
+
+    <!-- ══════════════════════════════════════════════
+        SCHEME DETAIL MODAL
+    ══════════════════════════════════════════════ -->
+    <div class="modal-overlay" id="modalOverlay" onclick="closeModal()">
+      <div class="modal-box" onclick="event.stopPropagation()">
+        <button class="modal-close-btn" onclick="closeModal()">✕</button>
+        <div id="modalContent"></div>
+      </div>
+    </div>
+
+
+    <!-- ══════════════════════════════════════════════
+        CHATBOT (AI Assistant)
+    ══════════════════════════════════════════════ -->
+    <!-- Floating chatbot button -->
+    <button class="chatbot-fab" id="chatbotFab" onclick="toggleChatbot()" title="Ask about schemes">
+      <span id="chatFabIcon">💬</span>
+    </button>
+
+    <!-- Chatbot panel -->
+    <div class="chatbot-panel" id="chatbotPanel">
+      <div class="chatbot-header">
+        <div class="chatbot-header-left">
+          <div class="chatbot-avatar">🤖</div>
+          <div>
+            <div class="chatbot-title" id="chatbotTitle">Scheme Assistant</div>
+            <div class="chatbot-subtitle" id="chatbotSubtitle">Ask me anything about government schemes</div>
+          </div>
+        </div>
+        <button class="chatbot-close" onclick="toggleChatbot()">✕</button>
+      </div>
+      <div class="chatbot-messages" id="chatbotMessages">
+        <div class="chat-msg bot">
+          <div class="chat-bubble">
+            👋 Hello! I can help you find and understand government schemes for Tamil Nadu and Puducherry. Ask me in English or Tamil!<br><br>
+            வணக்கம்! தமிழ்நாடு மற்றும் புதுச்சேரி அரசு திட்டங்களைப் பற்றி தமிழிலோ ஆங்கிலத்திலோ கேளுங்கள்!
+          </div>
+        </div>
+      </div>
+      <div class="chatbot-suggestions" id="chatSuggestions">
+        <button class="chat-suggestion" onclick="sendSuggestion(this)">Schemes for farmers</button>
+        <button class="chat-suggestion" onclick="sendSuggestion(this)">விவசாயிகளுக்கான திட்டங்கள்</button>
+        <button class="chat-suggestion" onclick="sendSuggestion(this)">Puducherry scholarships</button>
+        <button class="chat-suggestion" onclick="sendSuggestion(this)">SC/ST benefits</button>
+      </div>
+      <div class="chatbot-input-row">
+        <input type="text" class="chatbot-input" id="chatbotInput"
+          placeholder="Ask about any scheme..."
+          onkeydown="if(event.key==='Enter') sendChat()">
+        <button class="chatbot-send" onclick="sendChat()">➤</button>
+      </div>
+    </div>
+
+
+    <!-- Load order is critical: tn_data → py_data → data (merger) → script -->
+    <script src="tn_data.js"></script>
+    <script src="py_data.js"></script>
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+  </body>
+  </html>

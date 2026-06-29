@@ -1,0 +1,5 @@
+[
+  { "id": "1", "name_en": "Rainwater Harvesting (RWH) Promotion", "name_ta": "மழைநீர் சேகரிப்பு மேம்பாட்டுத் திட்டம்", "dept": "Water Resources", "category": "Conservation", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=Mzg=" },
+  { "id": "2", "name_en": "Kudimaramathu (Community Water Body Desilting)", "name_ta": "குடிமராமத்துத் திட்டம்", "dept": "Water Resources", "category": "Conservation", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=Mzg=" },
+  { "id": "3", "name_en": "Participatory Irrigation Management (PIM)", "name_ta": "பாசன மேலாண்மை பங்கேற்புத் திட்டம்", "dept": "Water Resources", "category": "Development", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=Mzg=" }
+]   

@@ -1,0 +1,9 @@
+[
+  { "id": "1", "name_en": "Free Desi Birds Distribution", "name_ta": "விலையில்லா நாட்டுக்கோழிகள் வழங்கும் திட்டம்", "dept": "Animal Husbandry", "category": "Livelihood", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=NA==" },
+  { "id": "2", "name_en": "Dairy Entrepreneurship Development Scheme", "name_ta": "பால் பண்ணை தொழில்முனைவோர் மேம்பாட்டுத் திட்டம்", "dept": "Animal Husbandry", "category": "Subsidy", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=NA==" },
+  { "id": "3", "name_en": "National Gopal Ratna Award (Dairy Excellence)", "name_ta": "தேசிய கோபால் ரத்னா விருது (சிறந்த பால் பண்ணையாளர்)", "dept": "Animal Husbandry", "category": "Award", "link": "https://dahd.gov.in/" },
+  { "id": "4", "name_en": "Livestock Insurance Scheme", "name_ta": "கால்நடை காப்பீட்டுத் திட்டம்", "dept": "Animal Husbandry", "category": "Insurance", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=NA==" },
+  { "id": "5", "name_en": "Financial Assistance to Fishermen during Lean Period", "name_ta": "மீன்பிடி தடைக்கால நிவாரண உதவித்தொகை", "dept": "Fisheries", "category": "Financial Aid", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=NA==" },
+  { "id": "6", "name_en": "Subsidized Biogas Plants for Rural Households", "name_ta": "ஊரகப் பகுதிகளுக்கு மானிய விலையில் உயிரி எரிவாயு கலன்கள்", "dept": "Animal Husbandry", "category": "Energy", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=NA==" },
+  { "id": "7", "name_en": "Matsya Kisan Samridhi Sah-yojana (Aquaculture Insurance)", "name_ta": "மீன் வளர்ப்பு காப்பீட்டுத் திட்டம்", "dept": "Fisheries", "category": "Insurance", "link": "https://www.myscheme.gov.in/" }
+]

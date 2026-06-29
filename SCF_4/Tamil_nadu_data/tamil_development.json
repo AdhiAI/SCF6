@@ -1,0 +1,14 @@
+[
+  { "id": "1", "name_en": "Financial Assistance to Tamil Scholars", "name_ta": "தமிழ் அறிஞர்களுக்கு நிதியுதவி", "dept": "Tamil Development", "category": "Scholar Support", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=MzE=" },
+  { "id": "2", "name_en": "Grant for Publication of Books", "name_ta": "நூல் வெளியிட நிதியுதவி", "dept": "Tamil Development", "category": "Literary", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=MzE=" },
+  { "id": "3", "name_en": "Awards for Best Books", "name_ta": "சிறந்த நூல்களுக்கான பரிசுகள்", "dept": "Tamil Development", "category": "Award", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=MzE=" },
+  { "id": "4", "name_en": "Tamil Development Awards (Chithirai Tirunal Awards)", "name_ta": "தமிழ் வளர்ச்சி விருதுகள் (சித்திரை திருநாள் விருதுகள்)", "dept": "Tamil Development", "category": "Award", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=MzE=" },
+  { "id": "5", "name_en": "Financial Assistance to Indigent Tamil Scholars", "name_ta": "வறுமையுற்ற தமிழ் அறிஞர்களுக்கு நிதியுதவி", "dept": "Tamil Development", "category": "Scholar Support", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=MzE=" },
+  { "id": "6", "name_en": "Free Bus Pass to Tamil Scholars", "name_ta": "தமிழ் அறிஞர்களுக்கு விலையில்லா பேருந்து பயண அட்டை", "dept": "Tamil Development", "category": "Travel", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=MzE=" },
+  { "id": "7", "name_en": "Pension to Anti-Hindi Agitators", "name_ta": "இந்தி எதிர்ப்பு தியாகிகளுக்கு ஓய்வூதியம்", "dept": "Tamil Development", "category": "Pension", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=MzE=" },
+  { "id": "8", "name_en": "Financial Assistance for Translation of Books", "name_ta": "நூல்களை மொழிபெயர்க்க நிதியுதவி", "dept": "Tamil Development", "category": "Literary", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=MzE=" },
+  { "id": "9", "name_en": "Prizes to Students for Tamil Oratorical Competitions", "name_ta": "மாணவர்களுக்கான தமிழ் பேச்சுப் போட்டிகளில் பரிசுகள்", "dept": "Tamil Development", "category": "Student Support", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=MzE=" },
+  { "id": "10", "name_en": "Maintenance of Memorials of Leaders", "name_ta": "தலைவர்களின் நினைவகங்கள் பராமரிப்பு", "dept": "Information and Public Relations", "category": "Heritage", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=MzE=" },
+  { "id": "11", "name_en": "Welfare Fund for Media Persons", "name_ta": "பத்திரிகையாளர்களுக்கான நல நிதி", "dept": "Information and Public Relations", "category": "Social Welfare", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=MzE=" },
+  { "id": "12", "name_en": "Pension to Journalists in Indigent Circumstances", "name_ta": "வறுமையுற்ற பத்திரிகையாளர்களுக்கான ஓய்வூதியம்", "dept": "Information and Public Relations", "category": "Pension", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=MzE=" }
+]

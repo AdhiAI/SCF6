@@ -1,0 +1,12 @@
+[
+  { "id": "1", "name_en": "Universal Public Distribution System (Rice for All)", "name_ta": "அனைவருக்கும் அரிசி வழங்கும் பொது விநியோகத் திட்டம்", "dept": "Food and Consumer Protection", "category": "Nutrition", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=Mw==" },
+  { "id": "2", "name_en": "Special Public Distribution System (Pulses/Oil)", "name_ta": "சிறப்பு பொது விநியோகத் திட்டம் (பருப்பு மற்றும் எண்ணெய்)", "dept": "Food and Consumer Protection", "category": "Nutrition", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=Mw==" },
+  { "id": "3", "name_en": "Antyodaya Anna Yojana (AAY) for Poorest of Poor", "name_ta": "அந்தியோதயா அன்ன யோஜனா (மிகவும் ஏழ்மையான குடும்பங்கள்)", "dept": "Food and Consumer Protection", "category": "Nutrition", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=Mw==" },
+  { "id": "4", "name_en": "Smart Ration Card Services", "name_ta": "ஸ்மார்ட் குடும்ப அட்டை சேவைகள்", "dept": "Food and Consumer Protection", "category": "Services", "link": "https://www.tnpds.gov.in/" },
+  { "id": "5", "name_en": "Fortified Rice Distribution", "name_ta": "செறிவூட்டப்பட்ட அரிசி விநியோகம்", "dept": "Food and Consumer Protection", "category": "Health", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=Mw==" },
+  { "id": "6", "name_en": "Kerosene Distribution Scheme", "name_ta": "மண்ணெண்ணெய் விநியோகத் திட்டம்", "dept": "Food and Consumer Protection", "category": "Energy", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=Mw==" },
+  { "id": "7", "name_en": "Price Stabilization Fund for Essential Commodities", "name_ta": "அத்தியாவசியப் பொருட்களுக்கான விலை நிலைநிறுத்த நிதி", "dept": "Food and Consumer Protection", "category": "Finance", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=Mw==" },
+  { "id": "8", "name_en": "Consumer Awareness and Protection Education", "name_ta": "நுகர்வோர் விழிப்புணர்வு மற்றும் பாதுகாப்பு கல்வி", "dept": "Food and Consumer Protection", "category": "Training", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=Mw==" },
+  { "id": "9", "name_en": "Cooperative Farm Fresh Outlets (Pasumai Nugarvor Angadi)", "name_ta": "கூட்டுறவு பண்ணை பசுமை நுகர்வோர் அங்காடிகள்", "dept": "Food and Consumer Protection", "category": "Livelihood", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=Mw==" },
+  { "id": "10", "name_en": "Village Grain Bank Scheme", "name_ta": "கிராம தானிய வங்கித் திட்டம்", "dept": "Food and Consumer Protection", "category": "Nutrition", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=Mw==" }
+]

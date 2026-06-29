@@ -1,0 +1,5 @@
+[
+  { "id": "1", "name_en": "GST Composition Scheme for Small Traders", "name_ta": "சிறு வணிகர்களுக்கான ஜிஎஸ்டி கூட்டுத் திட்டம்", "dept": "Commercial Taxes", "category": "Business", "link": "https://www.tn.gov.in/scheme_details.php?id=NQ==" },
+  { "id": "2", "name_en": "Government Servant Health Insurance Scheme (NHIS)", "name_ta": "அரசு ஊழியர்களுக்கான புதிய மருத்துவக் காப்பீட்டுத் திட்டம்", "dept": "Human Resources", "category": "Insurance", "link": "https://www.tn.gov.in/scheme_details.php?id=MTY=" },
+  { "id": "3", "name_en": "Summer Internship Programme 2026", "name_ta": "கோடைக்கால பயிற்சித் திட்டம் 2026", "dept": "Human Resources", "category": "Training", "link": "https://www.tn.gov.in/scheme_details.php?id=MTY=" }
+]

@@ -1,0 +1,5 @@
+[
+  { "id": "1", "name_en": "Road Safety Infrastructure Fund", "name_ta": "சாலை பாதுகாப்பு உட்கட்டமைப்பு நிதி", "dept": "Highways", "category": "Infrastructure", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=MTM=" },
+  { "id": "2", "name_en": "Chief Minister’s Road Development Programme (CMRDP)", "name_ta": "முதலமைச்சரின் சாலை மேம்பாட்டுத் திட்டம்", "dept": "Highways", "category": "Development", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=MTM=" },
+  { "id": "3", "name_en": "Bypass and Flyover Fast-track Scheme", "name_ta": "புறவழிச்சாலை மற்றும் மேம்பால விரைவுத் திட்டம்", "dept": "Highways", "category": "Infrastructure", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=MTM=" }
+]

@@ -1,0 +1,5 @@
+[
+  { "id": "1", "name_en": "Stamp Duty Concession for First Time Home Buyers", "name_ta": "முதல்முறை வீடு வாங்குவோருக்கான முத்திரை வரிச் சலுகை", "dept": "Registration", "category": "Finance", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=NQ==" },
+  { "id": "2", "name_en": "SAMADHAN Scheme for Tax Disputes", "name_ta": "வரி நிலுவைத் தொகைக்கான சமாதான் திட்டம்", "dept": "Commercial Taxes", "category": "Statutory", "link": "https://www.tn.gov.in/scheme_list.php?dep_id=NQ==" },
+  { "id": "3", "name_en": "Online Patta Transfer and EC Services", "name_ta": "ஆன்லைன் பட்டா மாறுதல் மற்றும் வில்லங்கச் சான்று சேவைகள்", "dept": "Registration", "category": "Services", "link": "https://tnreginet.gov.in/" }
+]

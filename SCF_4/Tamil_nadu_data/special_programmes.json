@@ -1,0 +1,5 @@
+[
+  { "id": "1", "name_en": "Kalaignar Magalir Urimai Thogai Scheme", "name_ta": "கலைஞர் மகளிர் உரிமைத் தொகைத் திட்டம் (மாதம் ₹1,000)", "dept": "Special Programme", "category": "Financial Aid", "link": "https://www.tn.gov.in/scheme_details.php?id=MzI=" },
+  { "id": "2", "name_en": "Naan Mudhalvan (Statewide Skill Development)", "name_ta": "நான் முதல்வன் (மாநில அளவிலான திறன் மேம்பாட்டுத் திட்டம்)", "dept": "Special Programme", "category": "Skill Development", "link": "https://www.naanmudhalvan.tn.gov.in/" },
+  { "id": "3", "name_en": "Makkalai Thedi Maruthuvam (Flagship Healthcare)", "name_ta": "மக்களைத் தேடி மருத்துவம்", "dept": "Special Programme", "category": "Medical Care", "link": "https://www.tn.gov.in/scheme_details.php?id=MTI=" }
+]

@@ -1,0 +1,7 @@
+[
+  { "id": "1", "name_en": "Tamil Nadu Construction Workers Welfare Board Assistance", "name_ta": "தமிழ்நாடு கட்டுமானத் தொழிலாளர்கள் நல வாரிய உதவிகள்", "dept": "Labour Welfare", "category": "Social Security", "link": "https://www.tn.gov.in/scheme_details.php?id=MTk=" },
+  { "id": "2", "name_en": "Marriage Assistance for Registered Workers", "name_ta": "பதிவு செய்யப்பட்ட தொழிலாளர்களுக்கான திருமண நிதியுதவி", "dept": "Labour Welfare", "category": "Financial Aid", "link": "https://www.tn.gov.in/scheme_details.php?id=MTk=" },
+  { "id": "3", "name_en": "Maternity Benefit for Women Workers", "name_ta": "பெண் தொழிலாளர்களுக்கான மகப்பேறு நல உதவி", "dept": "Labour Welfare", "category": "Maternal Care", "link": "https://www.tn.gov.in/scheme_details.php?id=MTk=" },
+  { "id": "4", "name_en": "Accident Insurance Scheme for Unorganized Workers", "name_ta": "அசாதாரண விபத்து காப்பீட்டுத் திட்டம்", "dept": "Labour Welfare", "category": "Insurance", "link": "https://www.tn.gov.in/scheme_details.php?id=MTk=" },
+  { "id": "5", "name_en": "Tamil Nadu Skill Development Corporation (TNSDC) Training", "name_ta": "தமிழ்நாடு திறன் மேம்பாட்டுக் கழகப் பயிற்சி", "dept": "Labour Welfare", "category": "Training", "link": "https://www.tnsdc.tn.gov.in/" }
+]
